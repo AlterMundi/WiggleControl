@@ -1,5 +1,7 @@
 # Developing WiggleControl
 
+Read [NORTE.md](NORTE.md), this project's map, before planning, reviewing or ruling on work here.
+
 Read docs/CONTEXT.md, docs/DEVELOPMENT.md and docs/research/state-of-the-art.md
 before selecting dependencies or architecture. Ordinary checkout: ~/Projects/WiggleControl.
 Inspect supported APIs/configuration, model preprocessing and relevant tests before
